@@ -5,7 +5,7 @@ A lightweight local chat web application built with **FastAPI** and **Gradio**, 
 ## Project Structure
 
 ```text
-task5_Mlops/
+local-qwen-fastapi-gradio/
 └── my_project/
     ├── requirements.txt
     └── app/
